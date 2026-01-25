@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playwright Testing Demo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Playwright Testing Demo Page</h1>
+
+        <!-- Login Form Section -->
+        <section class="section" id="login-section">
+            <h2>Login Form</h2>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="email-input">Email:</label>
+                    <input type="email" id="email-input" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="password-input">Password:</label>
+                    <input type="password" id="password-input" placeholder="Enter your password" required>
+                </div>
+                <button type="submit" id="login-button">Login</button>
+                <div id="login-message" class="message"></div>
+            </form>
+        </section>
+
+        <!-- Counter Section -->
+        <section class="section" id="counter-section">
+            <h2>Counter</h2>
+            <div class="counter-display">
+                <span id="counter-value">0</span>
+            </div>
+            <button id="increment-button">Increment</button>
+        </section>
+
+        <!-- Todo List Section -->
+        <section class="section" id="todo-section">
+            <h2>Todo List</h2>
+            <div class="todo-input-group">
+                <input type="text" id="todo-input" placeholder="Enter a task">
+                <button id="add-task-button">Add Task</button>
+            </div>
+            <ul id="todo-list"></ul>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
